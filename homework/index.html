@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คิดเลขคิดจริง</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body style="background-color: #aadaf6; color: #5eff00;">
+    <div class="margintop">
+        <center>
+        <div class="cal">
+                <h1>เครื่องคิดเลขสุดเจ๋ง</h1>   
+         
+            <div>
+                <label for="number1"></label>
+                <input name= nuber1 value="number1" id="number1" type="number">
+            </div>
+      
+        <div >
+            <label><input type="radio" name="operator" value="+" id="+"> +</label>
+            <label><input type="radio" name="operator" value="-" id="-"> -</label>
+            <label><input type="radio" name="operator" value="*" id="*"> *</label>
+            <label><input type="radio" name="operator" value="/" id="/"> /</label>
+        </div> 
+       
+        <div>
+            <label for="number2"></label>
+            <input name= nuber2 value="number2" id="number2" type="number">
+        </div>
+        
+        <div class="button">
+            <button onclick="calculate()">คำนวณ</button>
+        </div>
+        
+        <div>
+            <p id="result">คำตอบ</p> 
+        </div>
+        </center>
+    </div>
+    <script src="index.js"></script>
+    
+</body>
+</html>

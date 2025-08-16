@@ -1,0 +1,29 @@
+.box {
+    width: 100px;
+    height: 100px;
+    transition: 400ms;
+}
+
+.aqua {
+    background-color: aqua;
+}
+
+.box :hover {
+    background-color: aquamarine;
+}
+
+.box:focus {
+    background-color: black;
+    color: azure;
+}
+.marginmid {
+    margin-top: 340px;
+}
+
+.mar10 {
+    margin-bottom: 10px;
+}
+
+.radius {
+    border-radius: 3px;
+}

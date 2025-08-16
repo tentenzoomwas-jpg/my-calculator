@@ -1,0 +1,45 @@
+body {
+  background-color: black;
+  color: yellow;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.calculator {
+  background-color: #1a1a1a;
+  display: inline-block;
+  padding: 20px;
+  border-radius: 15px;
+  
+}
+
+input, select {
+  display: block;
+  width: 100px;
+  margin: 10px auto;
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+  font-size: 16px;
+}
+
+button {
+  background-color: yellow;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.margintop {
+    margin-top: 300px;
+}
